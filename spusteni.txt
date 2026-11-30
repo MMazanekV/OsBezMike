@@ -1,0 +1,2 @@
+qemu-system-i386 -drive format=raw,file=boot_vesa.bin
+qemu-system-i386 -vga std  -drive format=raw,file=boot_vesa4.bin

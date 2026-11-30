@@ -1,0 +1,1011 @@
+    2  nmap --help
+    3  nmap 192.168.0.1/24 -O -sV
+    4  nmap 192.168.0.1/24 -O 
+    7  kill 636
+    8  sudo kill 636
+    9  sudo kill 771
+   10  sudo airmon-ng start wlan0
+   11  sudo airmon-ng start wls0
+   12  sudo airmon-ng start wls1
+   13  ip show addr
+   14  ip link
+   15  sudo airmon-ng start eth0
+   16  sudo airmon-ng start wlan0mon
+   17  sudo airodump-ng wlan0mon
+   19  cd Dekstop
+   20  cd dekstop
+   29  cd home
+   32  cd Desktop
+   34  touch vystup.txt
+   35  echo "ahoj" >> vystup.txt
+   37  sudo airodump-ng wlan0mon >> vystup.txt
+   38  nano vystup.txt
+   41  timeout 1 sudo airodump-ng wlan0mon
+   42  timeout 2 sudo airodump-ng wlan0mon
+   43  timeout 3 sudo airodump-ng wlan0mon
+   44  timeout 5 sudo airodump-ng wlan0mon | grep "Vojtěch"
+   45  timeout 5 sudo airodump-ng wlan0mon
+   46  nano wifi.txt
+   47  sudo airodump-ng -c 13 --bssid  38:43:7D:19:C5:9B -w handshake wlan0mon
+   48  sudo apt install vim
+   49  sudo apt install nasm
+   51  sudo airplay-ng --deauth 10 -a 38:43:7D:19:C5:9B wlan0mon
+   52  sudo aireplay-ng --deauth 10 -a 38:43:7D:19:C5:9B wlan0mon
+   53  sudo aireplay-ng --deauth 10 -a EE:5E:4B:B2:06:BB wlan0mon
+   54  sudo nmap -sn 192.168.0.1/24
+   56  sudo aireplay-ng --deauth 10 -a 0E:3F:4C:CA:7F:93 wlan0mon
+   57  sudo aireplay-ng --deauth 10 -a 38:43:7D:19:C5:9B -c 0E:3F:4C:CA:7F:93 wlan0mon
+   58  sudo aireplay-ng --deauth 10 -a 38:43:7D:19:C5:9B -c 14:1A:97:5F:6E:62 wlan0mon
+   60  networkmanager
+   61  sudo systemctl start NetworkManager
+   66  sudo ./preklad.sh
+   68  echo history >> historie.txt
+   72  chmod +x preklad.sh
+   75  links google.com
+   76  links gentoo.org
+   77  vim asmprojekt1.asm
+   80  sudo apt install neofetch
+   83  qemu 
+   85  apt list --upgradable
+   86  sudo apt upgrade
+   87  shutdown
+   88  vim vlastnibranifuckkompilatorasm1.asm
+   90  ls | grep "brainfuck"
+   92  nano mujvlastnibranfuckasm3a.asm
+   93  :D
+   94  nano mujvlastnibranfuckasm4a.asm
+   99  nasm -f elf32 mujvlastnibranfuck4a.asm
+  101  nasm -f elf32 mujvlastnibranfuckasm4.asm
+  102  nano mujvlastnibranfuckasm4.asm
+  103  nasm -f elf32 mujvlastnibranfuckasm5a.asm
+  106  ./mujvlastnibranfuckasm5a
+  111  ./mujvlastnibranfuckasm6a
+  112  gdb /.mojevlastnibranfuckasm6
+  114  gdb ./mujvlastnibranfuckasm6a
+  118  nano vlastnibranfuckasm6.asm
+  123  gdb ./mujvlastnibranfuckasm6b
+  124  nano mujvlastnibranfuckasm6b.asm
+  126  nano branfk7.asm
+  128  nano branfk8.asm
+  131  gdb ./branfk8a
+  132  nano branfk8a.aasm
+  133  nano branfk8a.asm
+  135  ./branfk8b
+  138  cd downloads
+  140  LS
+  147  nano
+  148  sahutdnown -p now
+  149  shutdown -p now
+  150  shutdown -t now
+  151  locate metasploit
+  161  cd metasploit-framework
+  163  cd modules
+  165  cd exploits
+  167  cd windows
+  169  file email
+  170  cd email
+  175  nmap -p445 --script smb-vuln-ms17-010 192.168.0.0/24
+  176  mfs
+  177  mlf
+  178  msf
+  179  metasploit
+  183  ./branfk8a
+  184  gdb ./ branfk8a
+  185  gdb ./branfk8b
+  187  echo "ahoj"
+  190  touch /etc/doas.conf
+  191  sudo touch /etc/doas.conf
+  194  nano poznamky2
+  195  nano mujasmos1.txt
+  196  nano branfk8b.asm
+  198  nano mujasmosc.txt
+  199  nano mujasmos1c.txt
+  201  nano mujasmos1f.txt
+  202  nmap -help
+  203  nmap -sV -Pn 192.168.0.0/24
+  204  nmap -O 192.168.0.0/24
+  205  nmap 192.168.0.17
+  206  nmap 192.168.0.1/24
+  207  nmap -sV -Pn -O 192.168.0.17
+  208  nmap -sL 192.168.0.0/24
+  209  nmap --help >> nmaphelp.txt
+  210  nano nmaphelp.txt
+  211  nmap 192.168.0.17 -Pn
+  212  nmap -sT 192.168.0.17
+  213  nmap -A 192.168.0.17
+  214  history >> nmaphelp.txt
+  215  "msfconsole, hledat otevřené služby, hledat zranitelnosti těhle služeb, pak exploity ktere využívají zranitelnosti a pak doručit payload" >> nmaphelp.txt
+  216  "cat nmaphelp.txt" >> nmaphelp.txt
+  217  cat nmaphelp.txt
+  218  nmap -Sn -Pn 192.168.0.0/24
+  219  nmap -Sn -Pn 198.162.0.0/24
+  220  nmap -Sn -Pn 198.162.0.1/24
+  222  nmap -sN -Pn 198.162.0.1/24
+  224  nmap -sN -Pn 198.162.0.17 
+  228  nmap 192.168.0.0/24 -Pn -sT
+  230  doas
+  232  permit vojta
+  233  sudo apt install doas
+  234  permit user
+  235  doas permit vojta
+  236  doas permit user
+  237  doas -n true
+  238  sudo doas -n true
+  239  locate doas.conf
+  240  sudo nano /etc/doas.conf
+  241  ls -l /etc/doas.conf
+  243  doas apt install oneko
+  244  doas apt uninstall sudo
+  245  doas apt remove sudo
+  246  sudo echo "ahoj"
+  247  doas echo "ah"
+  248  doas whoami
+  249  sudo whoami
+  250  whoami
+  251  sudo apt remove sudo
+  252  doas dpkg --remove sudo
+  254  grep "logik"
+  255  ls | grep "logik"
+  256  nano mujlogikasm1.asm
+  257  nano mujasmos2.txt
+  258  nmap 192.168.0.0/24 -Pn -Sv
+  262  nmap 192.168.0.0/24 
+  264  nano mujasmos3.txt
+  265  nano pole1.asm
+  266  nasm elf -f pole2.asm
+  268  preklad.sh
+  269  alias preklad="./preklad.sh"
+  275  ./pole2a
+  276  nano pole2.asm
+  282  nano vlastnibranfuckasm6a.asm
+  283  nano mujvlastnibranfuckasm5a.asm
+  285  nano mojeskokynapad1.asm
+  288  preklad
+  291  nano mojeskokynapad1a.asm
+  294  ./mojeskokynapad1b
+  295  nano mojeskokynapad1b.asm
+  297  ./mojeskokynapad1c
+  298  nano mojeskokynapad1c.asm
+  300  ./mojeskokynapad1d
+  301  gdb ./mojeskokynapad1d
+  302  nano mojeskokynapad1d.asm
+  304  nano mojeskokynapad1f.asm
+  306  nano mojeskokynapad1g.asm
+  308  nano mojeskokynapad1h.asm
+  310  ./mojeskokynapad1i
+  311  gdb ./mojeskokynapad1i
+  312  nano mojeskokynapad1i.asm
+  314  ./mojeskokynapad1j
+  315  nano mojeskokynapad1j.asm
+  317  ./mojeskokynapad1k
+  318  gdb ./mojeskokynapad1k
+  319  nano mojeskokynapad1k.asm
+  321  ./mojeskokynapad1kk
+  322  gdb ./mojeskokynapad1kk
+  323  nano mojeskokynapad1kk.asm
+  325  ./mojeskokynapad1kkkk
+  326  gdb ./mojeskokynapad1kkkk
+  332  ./mojeskokynapad1kkkkk
+  334  gdb ./mojeskokynapad1kkkkk
+  337  přelož
+  341  ls | grep ".asm"
+  342  nano mojeskokynapad1kkkk.asm
+  344  nano mojeskokynapad1L.asm
+  346  ./mojeskokynapad1Ll
+  347  gdb ./mojeskokynapad1Ll
+  350  nano mojeskokynapad1Ll.asm
+  351  nano mojeskokynapad1M.asm
+  353  ./mojeskokynapad1MM
+  354  gdb ./mojeskokynapad1MM
+  358  nano mojeskokynapad1MM.asm
+  359  alias preloz="./preklad-sh"
+  361  alias preloz="./preklad.sh"
+  362  preloz
+  363  ./mojeskokynapad1MMM
+  367  ./mojeskokynapad1MMMM
+  368  gdb ./mojeskokynapad1MMMM
+  373  gdb ./skok1
+  374  echo "mhb8035, pic mikrokontroler bez progratoru, ofotit preklad.sh a novy skoky\n\n\n\n
+  375  nano skok1.asm
+  377  gdb ./skok1a
+  379  nano mojeskokynapad1MMM.asm
+  383  gdb ./skok
+  386  gdb ./skokk
+  388  nano mojeskokynapad1MMMM.asm
+  390  ./mojeskokynapad1N
+  391  nano mojeskokynapad1N.asm
+  394  gdb ./mojeskokynapad1Nn
+  395  ./mojeskokynapad1Nn
+  396  echo "ofotit muj kod skok.asm a mojeskokynapad1Nn"
+  397  bin cisla gdb
+  398  nano skok.asm
+  399  nano mojeskokynapad1Nn.asm
+  403  ./mojeskokynapad1O
+  404  gdb ./mojeskokynapad1O
+  405  nano mojeskokynapad1O.asm
+  409  ./mojeskokynapad1P
+  414  gdb./bi
+  415  gdb ./bi
+  421  000
+  424  ./bi
+  425  01
+  426  nano bi.asm
+  433  poweroff
+  434  links gentoo.org/downlaods/mirrors
+  435  links gentoo.org/downlaods
+  436  links gentoo.org/downloads/mirrors
+  437  echo "hehe"
+  438  echo "hehe /n"
+  439  echo "hehe" /n
+  444  ls | grep "bin"
+  445  nano binarnicislozevzstupumojehehe1.asm
+  446  ./bii
+  447  gdb ./bii
+  448  nano bii.asm
+  450  gdb ./biii
+  451  nano biii.asm
+  453  gdb ./bI
+  454  nano bI.asm
+  457  gdb ./BI
+  467  ./BII
+  468  gdb ./BII
+  472  echo "ENTER JE TAKY ZNAK TAKZE MUSIM VSECHNO ZADAT NARAZ"
+  474  ./BI
+  475  1
+  476  nano BI.asm
+  481  1000001
+  482  ./BIIII
+  483  nano BIIII.asm
+  484  gdb ./BIIII
+  485  nano binarnicislajinypostupmuj1.asm
+  488  nasm mojeskokynapad1P.asm
+  489  nano mojeskokynapad1P.asm
+  490  vim mojeskokynapad1P.asm
+  492  nano bincislajinypostupmujhmmm2.asm
+  493  nano bincislajinypostupmujhmmm1.asm
+  496  dbg ./ci
+  499  gdb ./ci
+  500  ./ci
+  501  strace ./ci
+  502  nano ci.asm
+  506  gdb ./ci2
+  507  ./ci2
+  509  strace ./ci2
+  510  echo "0111111123" | ./ci2
+  511  echo "011111110120720721111111123"
+  512  echo "011111110120720721111111123" | ./ci2
+  513  echo "přidat vynulování cl"
+  516  echo "01111111012072072401111111050523" | ./ci3
+  517  echo "011111110123" | ./ci3
+  518  ./ci3
+  520  sudo apt install tmux
+  523  $TMUX
+  524  tmux --help
+  525  tmux -T
+  526  tmux -2
+  530  "\n\n"
+  533  %%%
+  535  -q
+  537  $tmux -q
+  539  %%
+  542  la
+  552  cd usr
+  556  cd konstole
+  559  cd..
+  569  cd share
+  570  ls | grep "tmux"
+  571  ls | grep "terminal"
+  572  ls | grep "konsole"
+  573  file qterminal
+  574  file konsole
+  575  cd konsole
+  578  cd qterminal
+  581  locate tmux
+  582  nano /usr/share/doc/tmux/example_tmux.conf
+  584  cat 
+  585  tmux soource-file /usr/share/doc/tmux/example_tmux.conf
+  589  sudo nano /usr/share/doc/tmux/example_tmux.conf
+  590  sudo vim /usr/share/doc/tmux/example_tmux.conf
+  592  q
+  593  tmux -q
+  594  $TMUX -q
+  595  tmux source-file /usr/share/doc/tmux/example_tmux.conf
+  596  ^B
+  598  2
+  599  %
+  600  ping google.com
+  603  echo "50" | ./pole5d
+  605  ./pole5f
+  606  echo "50" | ./pole5f
+  610  echo "50" | ./pole5g
+  612  echo "50" | ./pole5h
+  614  echo "1350" | ./pole5h
+  615  echo "11133350" | ./pole5h
+  616  echo "11133350" | ./pole5i
+  617  ./gdb | echo "11133350" | ./pole5i
+  618  ./pole5i
+  619  0
+  620  gdb ./pole5i
+  622  echo "11133350" | ./pole5j
+  624  echo "11133350" | ./pole5l
+  625  gdb ./pole5j
+  627  echo "11133350" | ./pole5m
+  629  echo "1113" | ./pole5m
+  630  gdb ./pole5m
+  632  echo "11133350" | ./pole5o
+  634  echo ">++# | ./pole5q\n\n\!\n\!'\n'"
+  635  echo ">++#" | ./pole5q
+  637  echo ">++#:" | ./pole5q
+  638  gdb ./pole5qq
+  640  echo ">++#:" | ./pole6d
+  641  echo ">>++#:" | ./pole6d
+  642  echo ">>+++++>>+++----++++>>++#:" | ./pole6d
+  644  ./pole2b
+  651  nano pole5c.asm
+  654  histo
+  656  nano ci2.asm
+  657  nano skok2b.asm
+  659  nano pole2b.asm
+  660  vim pole2b.asm
+  661  vim pole2.asm
+  662  vim pole2a.asm
+  663  vim pole3.asm
+  665  nano pole2c.asm
+  666  ./pole2
+  667  nano pole2a.asm
+  669  ./pole4
+  670  nano pole4.asm
+  673  ./pole5d
+  674  echo "111350" | ./pole5d
+  675  echo "0" | ./pole5d
+  676  nano poznamkyy.txt
+  682  echo ">>|<<+=+#:" | ./pole7j
+  683  echo ">>|<<=#:" | ./pole7j
+  684  echo ">>|<<=>>+#:" | ./pole7j
+  685  ls | grep "pole"
+  686  vim pole6d.asm
+  690  echo ">>|<<=+#:" | ./pole7g
+  691  echo ">>|<<+=+#:" | ./pole7g
+  693  echo ">>|<<+=+#:" | ./pole7h
+  694  echo ">>|<<=+#:" | ./pole7h
+  696  echo ">>|<<=+#:" | ./pole7i
+  700  echo ">>+>>+>>+>>>>>>>>|<<<=>>>+#:" | ./pole7e
+  701  echo ">>+>>+>>+>#:" | ./pole7e
+  702  echo ">>+>>+>>+>>>>>>>>|<<<+=>>>+#:" | ./pole7e
+  704  gdb ./pole7e
+  705  echo ">>|<<=+#:" | ./pole7e
+  706  echo ">>|<<=+#:" | ./pole7j
+  708  >>+=
+  712  :
+  713  >|+#>>+=
+  714  ./pole7j
+  715  echo ">|+#>>+=" | ./pole7j
+  716  echo ">|>+>" | ./pole7j
+  717  echo ">||>>>+#=" | ./pole7j
+  718  ls | grep "pozna"
+  719  nano poznamky2.txt
+  720  vim pole7j.asm
+  722  vim pole7pokus.asm
+  729  echo ">>+++#:" | ./pole7j
+  731  nano stackpokus1.asm
+  732  nano stackpokus1b.asm
+  733  vim stackpokus1.asm
+  735  ls | grep "stackpokus"
+  737  ./stackpokus1b
+  738  gdb ./stackpokus1b
+  741  cd dev
+  743  find db0
+  744  find fb0
+  745  file fb0
+  746  nano fb0
+  747  ioctl
+  749  echo ">>+++#:" | ./pole7pokus
+  754  nano pole7pokus3.asm
+  755  gdb ./pole7pokus
+  756  echo ">>+++#:" | ./pole7pokus2
+  757  nano pole7pokus2.asm
+  760  nano preklad.sh
+  762  ./pokusstack1a
+  763  gdb ./pokusstack1
+  764  gdb ./pokusstack1a
+  765  nano pokusstack1a.asm
+  767  ,/pokusstack1d
+  768  ./pokusstack1d
+  769  gdb ./pokusstack1d
+  770  nano cpp1.cpp
+  773  vim preklad.sh
+  774  vim preklad2.sh
+  775  mkdir MikeOSVlastni1
+  778  sudo cp mikeosmuj1.asm /MikeOSVlastni1
+  783  find preklad2.sh
+  784  chmod +x preklad2.sh
+  785  ls | touch "soubory"
+  787  ls >> soubory.txt
+  788  nano soubory
+  789  nano soubory.txt
+  790  cp preklad2.sh /MikeOSVlastni1
+  791  sudo cp preklad2.sh /MikeOSVlastni1
+  795  sudo cp /preklad2.sh /MikeOSVlastni1
+  796  sudo cp vojta/preklad2.sh /MikeOSVlastni1
+  797  path
+  802  cd vojta
+  803  cd vojtanasm -f bin -o myfirst.bin myfirst.asm\n\nHere we assemble the code from our text file into a raw binary file of machine-code instructions. With the -f bin flag, we tell NASM that we want a plain binary file (not a complicated Linux executable - we want it as plain as possibleThe -o myfirst.bin part tells NASM to generate the resulting binary in a file called myfirst.bin.\n\nNow we need a virtual floppy disk image to which we can write our bootloader-sized kernel. Copy mikeos.flp from the disk_images/ directory of the MikeOS bundle into your home directory, and rename it myfirst.flp. Then enter:\n\ndd status=noxfer conv=notrunc if=myfirst.bin of=myfirst.flp\n\nThis uses the 'dd' utility to directly copy our kernel to the first sector of the floppy disk image. When it's done, we can boot our new OS using the QEMU PC emula
+  805  ls | grep "Mike"
+  806  file MikeOSVlastni1
+  811  man cp
+  812  sudo cp -v  preklad2.sh /MikeOSVlastni1
+  821  vim mikeosmuj1.asm
+  827  hexdump -C mikeos.flp
+  828  hexdump -C mikeos.flp >> mikeoshexdump.txt
+  829  nano mikeoshexdump.txt
+  830  echo "temple os, muj os, nasm a gentoo skript"
+  831  ls | grep "gentoo"
+  832  vim gentoo_install_skript.sh
+  833  nano poznamky-had.txt
+  834  ls | grep "mike"
+  841  nano mikeosmuj2d
+  848  sudo apt instlal tor
+  849  sudo apt install tor
+  853  sudo systemctl start tor
+  858  sudo systemctl status tor
+  860  tor
+  861  cd MikeOSv
+  866  nano mikeosmuj2c.asm
+  871  g++ cpp2.cpp
+  873  ./cpp2
+  874  man g++
+  875  g++ cpp2.cpp -o cpp2
+  878  ls ..
+  879  g++ cpp2.cpp -o cpp2 -lfmt
+  880  g++ cpp2.cpp -o cpp2 
+  881  gcc cpp2.cpp -o cpp2 
+  882  nano mikeosmuj2e.asm
+  883  nano mikeosmuj2F.asm
+  884  nano mikeosmuj2f.asm
+  887  cat mikeosmuj2g.asm
+  892  g++ cpp2.cpp -o cppp
+  893  ./cppp
+  895  g++ cpp2.cpp -o cpppp
+  904  ./c+
+  905  g++ cpp2.cpp -o c+
+  907  g++ cpp2.cpp -o c++
+  908  ./c++
+  909  nano cpp2.cpp
+  910  nano cpp2a.cpp
+  911  nano cpp4.cpp
+  913  g++ cpp5.cpp -o enumtest
+  915  g++ cpp5.cpp -o enumtestt
+  917  g++ cpp5.cpp -o enumtesttt
+  919  g++ cpp5.cpp -o enumtestttt
+  921  g++ cpp5.cpp -o enumtesttttt
+  922  ./enumtesttttt
+  924  g++ cpp5.cpp -o enumtestttttt
+  925  ./enumtestttttt
+  926  nano cpp5.cpp
+  927  g++ cpp5a.cpp -o skk
+  928  nano cpp6.cpp
+  930  ifconfig
+  932  netcat -h
+  935  nano hmmm
+  937  nano vobo2.txt
+  938  nano vobo.txt
+  940  nano voboooo.txt
+  941  nano voboooo
+  943  nano mujvlastnibranfuckasm6a.asm
+  944  nano gentoo_install_skript.sh
+  947  nano mikeos.flp
+  948  nano mikeosmuj2d.asm
+  949  nano mikeosmuj.asm
+  952  objdump -h
+  953  objdump --help
+  955  objdump -d mikeos.flp
+  956  objdump -D -b mikeosflp.bin -m i8086 mikeos.flp  
+  958  objdump -D -b binary -m i8086 mikeos.flp  
+  959  objdump -D -b binary -m i8086 mikeos.flp  >> mikeosflpobjdump.txt
+  962  nano historie.txt
+  963  nano oblibeneprikazy.txt
+  965  lclear
+  968  nano pokusalg1.cpp
+  971  nano mikeosflpobjdump.txt
+  972  nano dkijistra.txt
+  973  g++ pokusalg1.cpp -o alg1
+  974  g++ pokusalg1e.cpp -o alg1
+  976  nano algg.txt
+  978  \n
+  979  if(x==4){                                                                          │   33 | endl;
+  980  g++ pokusalg1g.cpp -o alg1
+  982  g++ pokusalg1e.cpp -o alg1 >> algg.txt
+  983  g++ pokusalg1h.cpp -o alg1
+  984  ./alg1
+  985  g++ pokusalg1i.cpp -o alg1i
+  986  ./alg1i
+  987  g++ pokusalg1j.cpp -o alg1j
+  988  ./alg1j
+  989  g++ pokusalg1j.cpp -o alg1jj
+  990  ./alg1jj
+  991  nano najitalg11.cpp
+  992  nmap -h
+  995  telnet 192.168.0.235 23
+  996  https://192.168.0.235:443
+  997  sudo apt install https
+  998  └─$ 
+ 1002  objdump --h
+ 1003  g
+ 1004  objdump -D -T\t
+ 1005  objdump -D -b binary -m i8086,intel mikeos.flp >> mikeosflpdis2.txt
+ 1006  objdump -D -b binary -m i8086,intel,intel64 mikeos.flp >> mikeosflpdis2.txt
+ 1007  objdump -D -b binary -m i8086,intel,intel-mnemonic mikeos.flp >> mikeosflpdis2.txt
+ 1008  objdump -D -b binary -m i8086,intel,intel-mnemonic,intel mikeos.flp >> mikeosflpdis2.txt
+ 1009  objdump -D -b binary -m i8086,intel,intel-mnemonic,intel, x86 mikeos.flp >> mikeosflpdis2.txt
+ 1012  ndiasm -b 16 mikeos.flp
+ 1013  sudo apt install ndiasm
+ 1014  ndisasm -b 16 mikeos.flp
+ 1015  ndisasm -b 16 mikeos.flp >> mikeosflpdis3intel.txt
+ 1016  nano mikeosflpdis3intel.txt
+ 1017  ndisasm -b 16 mikeos.flp | uniq >> mikeosflpdis4intel.txt
+ 1018  nano mikeosflpdis4intel.txt
+ 1020  sudo apt install virtualbox virtualbox-ext-pack -y\n
+ 1021  apt-get update
+ 1023  "Prodejna12." >> su root
+ 1024  echo "Prodejna12." | su root
+ 1026  sudo apt install nsnake
+ 1029  ./fibonacihosekvence1ggggggg
+ 1031  nano fibonacihosekvence1.asm
+ 1032  nano fibonacihosekvence1gggg.asm
+ 1035  nano preklad2.sh
+ 1036  cd
+ 1038  ls >> lssoubory.txt
+ 1039  nano lssoubory.txt
+ 1041  ./fibonacihosekvence1b
+ 1042  gdb ./fibonacihosekvence2b
+ 1044  gdb ./fibonacihosekvence1c
+ 1046  ./fibonacihosekvence1d
+ 1047  gdb ./fibonacihosekvence1d
+ 1049  ./fibonacihosekvence1e
+ 1050  gdb ./fibonacihosekvence1e
+ 1052  ./fibonacihosekvence1f
+ 1053  gdb ./fibonacihosekvence1f
+ 1055  ./fibonacihosekvence1g
+ 1056  gdb ./fibonacihosekvence1g
+ 1058  gdb ./fibonacihosekvence1gg
+ 1060  ./fibonacihosekvence1ggggg
+ 1061  ./preklad.sh
+ 1063  ggggggqwewwwwttzqweqwesssasadngd
+ 1070  wget --limit-rate=200k --no-clobber --convert-links --random-wait -r -p -E -e robots=off -U mozilla https://tinkeros.github.io/WbTempleOS/Home/Web/LineRep.html
+ 1072  file tinkeros.github.io
+ 1075  cd WbTempleOS
+ 1078  cd Kernel
+ 1079  find . -maxdepth 1 -type f | wc -l
+ 1081  links KMathA.html
+ 1086  ./fibonacihosekvence1gggggg
+ 1088  sudo apt install dosemu
+ 1089  ^[[200~sudo apt install git build-essential autoconf automake libtool bison flex libslang2-dev \\n                 libxt-dev libx11-dev libxpm-dev libxrender-dev libxft-dev \\n                 libsdl1.2-dev texinfo
+ 1090  ~
+ 1091  sudo apt install git build-essential autoconf automake libtool bison flex libslang2-dev \\n                 libxt-dev libx11-dev libxpm-dev libxrender-dev libxft-dev \\n                 libsdl1.2-dev texinfo\n
+ 1092  git clone https://github.com/dosemu2/dosemu2.git\ncd dosemu2\nmake\nsudo make install\n
+ 1097  sudo apt install dosemu2
+ 1098  which dosemu2
+ 1100  dosemu2
+ 1102  ls ~/dosemu2/bin/\n
+ 1103  wow
+ 1110  file install-sh
+ 1111  ./install-sh
+ 1112  sudo apt update\nsudo apt install build-essential autoconf automake bison flex libtool \\n                 libslang2-dev libx11-dev libxt-dev libxpm-dev \\n                 libjpeg-dev nasm\n
+ 1113  ./default-configure 
+ 1114  make
+ 1115  sudo make install
+ 1120  cd dosemu-1.4.0
+ 1123  ./install_systemwide
+ 1124  ./install_systemwide -help
+ 1125  cd /opt/dosemu
+ 1130  cd opt
+ 1132  cd microsoft
+ 1134  cd powershell
+ 1136  file 7
+ 1137  cd 7
+ 1139  dosemu
+ 1140  sudo apt install dosbox
+ 1141  neofetch
+ 1143  dosbox -x
+ 1144  sudo apt install dosbox-x
+ 1145  dosbox-x
+ 1146  sudo apt install openvpn
+ 1147  openvpn
+ 1151  sudo apt install yt-dlp
+ 1154  cd Videos
+ 1156  yt-dlp --flat-playlist -J https://www.youtube.com/watch?v=DNPjBvZxE3E&list=PLzKPazB-gIFhkNqn5NpBEd_BLiBeACLyA
+ 1158  yt-dlp "https://www.youtube.com/watch?v=DNPjBvZxE3E&list=PLzKPazB-gIFhkNqn5NpBEd_BLiBeACLyA"
+ 1159  cd ..
+ 1161  mkdir VideaStazenaZYT
+ 1162  cd VideaStazenaZYT
+ 1163  yt-dlp --cookies cookies.txt --sleep-interval 3 --max-sleep-interval 10 "https://www.youtube.com/watch?v=DNPjBvZxE3E&list=PLzKPazB-gIFhkNqn5NpBEd_BLiBeACLyA"
+ 1164  yt-dlp --cookies-from-browser cookies2.txt --sleep-interval 3 --max-sleep-interval 10 "https://www.youtube.com/watch?v=DNPjBvZxE3E&list=PLzKPazB-gIFhkNqn5NpBEd_BLiBeACLyA"
+ 1165  yt-dlp --cookies-from-browser firefox --sleep-interval 3 --max-sleep-interval 10 "https://www.youtube.com/watch?v=DNPjBvZxE3E&list=PLzKPazB-gIFhkNqn5NpBEd_BLiBeACLyA"
+ 1166  yt-dlp --cookies-from-browser firefox --sleep-interval 3 --max-sleep-interval 10 --playlist-items 60- "https://www.youtube.com/watch?v=DNPjBvZxE3E&list=PLzKPazB-gIFhkNqn5NpBEd_BLiBeACLyA"
+ 1167  WARNING: [youtube] The provided YouTube account cookies are no longer valid. They have likely been rotated in the browser as a security measure. For tips on how to effectively export YouTube cookies, refer to  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies .\n
+ 1168  yt-dlp --cookies-from-browser firefox --sleep-interval 3 --max-sleep-interval 10 --playlist-items 68- "https://www.youtube.com/watch?v=DNPjBvZxE3E&list=PLzKPazB-gIFhkNqn5NpBEd_BLiBeACLyA"
+ 1169  yt-dlp --cookies-from-browser firefox --sleep-interval 3 --max-sleep-interval 10 --playlist-items 78- "https://www.youtube.com/watch?v=DNPjBvZxE3E&list=PLzKPazB-gIFhkNqn5NpBEd_BLiBeACLyA"
+ 1170  yt-dlp --cookies-from-browser firefox --sleep-interval 3 --max-sleep-interval 10 --playlist-items 107- "https://www.youtube.com/watch?v=DNPjBvZxE3E&list=PLzKPazB-gIFhkNqn5NpBEd_BLiBeACLyA"
+ 1171  yt-dlp --cookies-from-browser firefox --sleep-interval 3 --max-sleep-interval 10 --playlist-items 111- "https://www.youtube.com/watch?v=DNPjBvZxE3E&list=PLzKPazB-gIFhkNqn5NpBEd_BLiBeACLyA"
+ 1172  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=HjneAhCy2N4"
+ 1173  yt-dlp --cookies-from-browser firefox "https://youtu.be/8-B6ryuBkCM?si=fq-yHNPh4x_IgHsM"
+ 1174  yt-dlp --cookies-from-browser firefox "https://youtu.be/Ui6QyzcD3_E?si=cUVFLOTJIKEbTLwW"
+ 1175  yt-dlp --cookies-from-browser firefox "https://youtu.be/GYlNoAMBY6o?si=C4MRhLy5JwfSBhCl"
+ 1176  yt-dlp --cookies-from-browser firefox "https://youtu.be/ioJkA7Mw2-U?si=B8Ki55QNX1xd7VbO"
+ 1177  yt-dlp --cookies-from-browser firefox "https://youtu.be/PVNAPWUxZ0g?si=L-8xry6V1DbMmMcw"
+ 1178  yt-dlp --cookies-from-browser firefox "https://youtu.be/eP_P4KOjwhs?si=J1uEW2HZRqVYPwvB"
+ 1179  yt-dlp --cookies-from-browser firefox "https://youtu.be/e5g8eYKEhMw?si=wWqa29qw7vxesboK"
+ 1180  yt-dlp --cookies-from-browser firefox "https://youtu.be/M9HHWFp84f0?si=zo0JJfpQzDWX4wHu"
+ 1181  du -sh .
+ 1182  sudo apt install virtualbox
+ 1183  virtualbox
+ 1184  sudo modprobe vboxdrv
+ 1185  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=HXkPE59KTlE"
+ 1186  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=G0E4u6TuSFo"
+ 1187  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=LJJn4AI43vE"
+ 1188  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=Xy1aBvPJtVo"
+ 1189  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=YQvsBkz6Yqs"
+ 1191  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/playlist?list=PLZQftyCk7_SeZRitx5MjBKzTtvk0pHMtp"
+ 1192  yt-dlp --cookies-from-browser firefox "https://youtu.be/LnzuMJLZRdU?si=O1reZAXJb6FDGQIY"
+ 1193  yt-dlp --cookies-from-browser firefox "https://youtu.be/yl8vPW5hydQ?si=IAejqKxtSsQcpI0_"
+ 1194  vim pyramida.cpp
+ 1195  g++ pyramida.cpp -o pyramida1
+ 1205  g++ mujhad1.cpp -o hadd
+ 1220  ./hadd
+ 1222  g++ mujhad1.cpp -o haddd
+ 1223  ./haddd
+ 1227  g++ mujhad1.cpp -o hadddd
+ 1228  ./hadddd
+ 1229  vim mujhad1.cpp
+ 1236  g++ mujhad2.cpp -o h
+ 1237  ./h
+ 1239  g++ mujhad2.cpp -o hh
+ 1240  ./hh
+ 1242  g++ mujhad2.cpp -o hha
+ 1243  ./hha
+ 1245  g++ mujhad2.cpp -o hhaa
+ 1246  ./hhaa
+ 1247  vim mujhad2.cpp
+ 1248  g++ mujhad2.cpp -o hhaaa
+ 1249  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=QBmPEBubtJo"
+ 1250  cat sol-heap.cpp
+ 1251  objdump -D -b binary -m i8086 mikeos.flp
+ 1252  objdump -D -b binary -m i8086 -M intel mikeos.flp
+ 1254  nc -vz <192.168.0.52> 62078
+ 1255  nc  <192.168.0.52> 62078
+ 1256  netcat <192.168.0.52> 62078
+ 1257  netcat --help
+ 1258  nc -h
+ 1259  netcat -s 192.168.0.52
+ 1260  netcat -s 192.168.0.52 62078
+ 1262  nmap 192.168.0.0/24 -Pn -sV
+ 1263  nano vektornagraf1.cpp
+ 1267  g++ vektornagraf1.cpp -o vek
+ 1268  ./vek
+ 1269  g++ vektornagraf1.cpp -o vek2
+ 1270  ./vek2
+ 1271  g++ vektornagraf1.cpp -o vek3
+ 1272  ./vek3
+ 1273  g++ vektornagraf1a.cpp -o vek4
+ 1274  g++ vektornagraf1a.cpp -o vek4a
+ 1275  ./vek4a
+ 1276  g++ vektornagraf1a.cpp -o vek4aa
+ 1277  ./vek4aa
+ 1278  g++ vektornagraf1a.cpp -o vek4aaa
+ 1279  ./vek4aaa
+ 1280  g++ vektornagraf1b.cpp -o vek5
+ 1281  ./vek5
+ 1282  g++ vektornagraf1b.cpp -o vek5a
+ 1283  ./vek5a
+ 1284  nano vektornagraf1b.cpp
+ 1285  g++ vektornagraf1c.cpp -o vek6
+ 1286  ./vek6
+ 1287  g++ vektornagraf1c.cpp -o vek6a
+ 1288  ./vek6a
+ 1289  g++ vektornagraf1c.cpp -o vek6b
+ 1290  ./vek6b
+ 1291  g++ vektornagraf1c.cpp -o vek6c
+ 1292  ./vek6c
+ 1293  g++ vektornagraf1c.cpp -o vek6d
+ 1294  ./vek6d
+ 1295  g++ vektornagraf1c.cpp -o vek6e
+ 1296  ./vek6e
+ 1297  g++ vektornagraf1d.cpp -o vek6f
+ 1299  g++ vektornagraf1d.cpp -o vek6g
+ 1301  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=_HLAWI84aFA&pp=ygUfY29kaW5nIG1hbGxvYyBpbiBjIGZyb20gc2NyYXRjaA%3D%3D"
+ 1302  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=Kzx9hbyfRPw&pp=ygUWdGVycnkgYSBkYXZpcyBncmFwaGljcw%3D%3D"
+ 1303  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=wFtvrUJMFrE&pp=ygUWdGVycnkgYSBkYXZpcyBncmFwaGljcw%3D%3D"
+ 1304  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=QBmPEBubtJo&pp=ygUWdGVycnkgYSBkYXZpcyBncmFwaGljc9gGBA%3D%3D"
+ 1305  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=Raej8C2yIEc&pp=ygURdGVtcGxlb3MgaW4gZGVwdGg%3D"
+ 1306  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=UCgoxQCf5Jg&pp=ygURdGVtcGxlb3MgaW4gZGVwdGg%3D"
+ 1307  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=cqL3jvlU61c&pp=ygUQZG9vbSBzb3VyY2UgY29kZQ%3D%3D"
+ 1308  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=Sv8yu12y5zM&pp=ygUccmV2ZXJzZSBlbmdpbmVlcmluZyB3YW5uYWNyedIHCQmyCQGHKiGM7w%3D%3D"
+ 1309  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=O2tV9q6784k"
+ 1310  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=0c8b7YfsBKs"
+ 1311  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=Zmtxl7LZwjQ"
+ 1312  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=HjneAhCy2N4&list=PL9vTTBa7QaQOoMfpP3ztvgyQkPWDPfJez"
+ 1313  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=MwPjvJ9ulSc&list=PLm3B56ql_akNcvH8vvJRYOc7TbYhRs19M"
+ 1314  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=lp9cqlngCZQ"
+ 1315  ./vek6g
+ 1317  g++ vektornagraf1ca.cpp -o vek6ee
+ 1318  ./vek6ee
+ 1319  nano vektornagraf1c.cpp
+ 1323  g++ vektornagraf1ca.cpp -o vek6eee
+ 1325  g++ vektornagraf1ca.cpp -o vek6eeee
+ 1326  ./vek6eee
+ 1327  ./vek6eeee
+ 1329  g++ vektornagraf1ca.cpp -o vek6eeeee
+ 1331  g++ vektornagraf1ca.cpp -o vek6eeeeee
+ 1332  ./vek6eeeee
+ 1334  ./vek6eeeeeee
+ 1335  ./vek6eeeeee
+ 1337  g++ vektornagraf1ca.cpp -o vek6f
+ 1340  g++ vektornagraf1ca.cpp -o vek6g
+ 1345  ./vek6ga
+ 1346  g++ vektornagraf1ca.cpp -o vek6ga
+ 1348  g++ vektornagraf1ca.cpp -o vek6gaa
+ 1351  g++ vektornagraf1cb.cpp -o vek6h
+ 1352  ./vek6h
+ 1355  nano vektornagraf1ca.cpp
+ 1357  g++ vektornagraf1cb.cpp -o vek6ha
+ 1358  ./vek6ha
+ 1360  g++ vektornagraf1cb.cpp -o vek6haa
+ 1363  ./vek6gaa
+ 1365  ./vek6f
+ 1366  ./vek6haa
+ 1367  nano vektornagraf1cb.cpp
+ 1368  g++ vektornagraf1cc.cpp -o vek6hb
+ 1369  ./vek6hb
+ 1371  g++ vektornagraf1cc.cpp -o vek6hc
+ 1372  ./vek6hc
+ 1378  g++ vektornagraf1ccc.cpp -o vek6hd
+ 1379  ./vek6hd
+ 1380  nano vektornagraf1cc.cpp
+ 1381  nano hraemoji1.cpp
+ 1384  cat preklad2.sh
+ 1385  cat mikeosmuj2a.asm
+ 1386  nano mikeosmuj2a.asm
+ 1389  ls -lt
+ 1390  nano mikeosmuj1.asm
+ 1397  cat mikeosmuj1.asm
+ 1398  cat mikeossablona1.asm
+ 1399  nano mikeossablona1.asm
+ 1404  ./preklad2.sh
+ 1405  nano mikeossablona1a.asm
+ 1406  ./preklad2.sh
+ 1407  nano mikeossablona1aa.asm
+ 1408  ./preklad2.sh
+ 1409  nano mikeossablona1aa.asm
+ 1410  ./preklad2.sh
+ 1411  cd MikeOSVlastnI1
+ 1412  cd MikeOSVlastni1
+ 1413  ls
+ 1414  tmux
+ 1415  nano mujhadik1.cpp
+ 1416  g++ mujhadik1.cpp -o hadi
+ 1417  nano mujhadik1.cpp
+ 1418  g++ mujhadik1.cpp -o hadi
+ 1419  nano mujhadik1.cpp
+ 1420  g++ mujhadik1.cpp -o hadi
+ 1421  ./hadi
+ 1422  nano mujhadik1.cpp
+ 1423  cd Downloads
+ 1424  ls
+ 1425  cwd
+ 1426  wd
+ 1427  pwd
+ 1428  cd Downloads
+ 1429  ls
+ 1430  cd tinkeros,
+ 1431  cd tinkeros.github.io
+ 1432  ls
+ 1433  cd kopirovat
+ 1434  ls
+ 1435  nano sol-heap.cpp
+ 1436  nano mikeossablona1bbc.asm
+ 1437  ./preklad2.sh
+ 1438  nano mikeossablona2a.asm
+ 1439  ./preklad2.sh
+ 1440  nmap 192.168.0.0/24
+ 1441  history
+ 1442  exit
+ 1443  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=nB6724G3b3E&list=PLOhIQl5agdKU9JMmq2Fvy1MyiGZV6cBXC"
+ 1444  --list-formats
+ 1445  yt-dlp --list-formats
+ 1446  yt-dlp --list-formats "https://www.youtube.com/watch?v=nB6724G3b3E&list=PLOhIQl5agdKU9JMmq2Fvy1MyiGZV6cBXC"
+ 1447  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=nB6724G3b3E&list=PLOhIQl5agdKU9JMmq2Fvy1MyiGZV6cBXC"
+ 1448  yt-dlp --help
+ 1449  yt-dlp --cookies-from-browser firefox -t mp4 "https://www.youtube.com/watch?v=nB6724G3b3E&list=PLOhIQl5agdKU9JMmq2Fvy1MyiGZV6cBXC"
+ 1450  yt-dlp --cookies-from-browser firefox -t mkv "https://www.youtube.com/watch?v=nB6724G3b3E&list=PLOhIQl5agdKU9JMmq2Fvy1MyiGZV6cBXC"
+ 1451  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=nB6724G3b3E&list=PLOhIQl5agdKU9JMmq2Fvy1MyiGZV6cBXC"
+ 1452  clear
+ 1453  yt-dlp --help
+ 1454  yt-dlp -U
+ 1455  sudo apt update yt-dlp
+ 1456  sudo apt update
+ 1457  yt-dlp --cookies-from-browser firefox -i --yes-playlist -R  "https://www.youtube.com/watch?v=nB6724G3b3E&list=PLOhIQl5agdKU9JMmq2Fvy1MyiGZV6cBXC"
+ 1458  yt-dlp --cookies-from-browser firefox -i --yes-playlist -R 3  "https://www.youtube.com/watch?v=nB6724G3b3E&list=PLOhIQl5agdKU9JMmq2Fvy1MyiGZV6cBXC"
+ 1459  yt-dlp --cookies-from-browser firefox "https://www.youtube.com/watch?v=nB6724G3b3E"
+ 1460  yt-dlp --cookies-from-browser firefox -vU "https://www.youtube.com/watch?v=nB6724G3b3E"
+ 1461  vim pokus.cpp
+ 1462  g++ pokus.cpp -o pikos
+ 1463  vim pokus.cpp
+ 1464  g++ pokus.cpp -o pikos
+ 1465  vim pokus.cpp
+ 1466  g++ pokusi.cpp -o pik
+ 1467  ./pik
+ 1468  vim pokusi.cpp
+ 1469  g++ pokous.cpp -o pi
+ 1470  vim pokusi.cpp
+ 1471  g++ pokous.cpp -o pi
+ 1472  vim pokusi.cpp
+ 1473  g++ pokous.cpp -o pi
+ 1474  vim pokusi.cpp
+ 1475  g++ pokousi.cpp -o p
+ 1476  g++ pokusi.cpp -o p
+ 1477  ./p
+ 1478  echo"hehe"
+ 1479  echo "hehE"
+ 1480  clear
+ 1481  man clear
+ 1482  vim mujhad3.cpp
+ 1483  history
+ 1484  vim mujhad3.cpp
+ 1485  nano napad.txt
+ 1486  wireshark
+ 1487  vim fiks1.cpp
+ 1488  g++ fisk1.cpp -o fik
+ 1489  g++ fiks1.cpp -o fik
+ 1490  vim fiks1.cpp
+ 1491  g++ fiks1.cpp -o fik
+ 1492  vim fiks1.cpp
+ 1493  g++ fiks1.cpp -o fik
+ 1494  vim fiks1.cpp
+ 1495  g++ fiks1.cpp -o fik
+ 1496  vim fiks1.cpp
+ 1497  g++ fiks1.cpp -o fik
+ 1498  vim fiks1.cpp
+ 1499  g++ fiks1.cpp -o fik
+ 1500  vim fiks1.cpp
+ 1501  g++ fiks1.cpp -o fik
+ 1502  vim fiks1.cpp
+ 1503  g++ fiks1.cpp -o fik
+ 1504  vim fiks1.cpp
+ 1505  g++ fiks1.cpp -o fik
+ 1506  vim fiks1.cpp
+ 1507  g++ fiks1.cpp -o fik
+ 1508  ./fik
+ 1509  vim fiks1.cpp
+ 1510  g++ fiks1.cpp -o fikk
+ 1511  ./fikk
+ 1512  g++ fiks1.cpp -o fikk
+ 1513  vim fiks1.cpp
+ 1514  g++ fiks1.cpp -o fikkk
+ 1515  vim fiks1.cpp
+ 1516  g++ fiks1.cpp -o fikkk
+ 1517  vim fiks1.cpp
+ 1518  g++ fiks1.cpp -o fikkk
+ 1519  ,/fikkk
+ 1520  ./fikkk
+ 1521  vim fiks1.cpp
+ 1522  g++ fikk.cpp -o fikkkk
+ 1523  vim fikk.cpp
+ 1524  g++ fikk.cpp -o fikkkk
+ 1525  ./fikkkk
+ 1526  vim fikk.cpp
+ 1527  ./fikkkk
+ 1528  vim fikk.cpp
+ 1529  sudo apt install wifite
+ 1530  wifite
+ 1531  root wifite 
+ 1532  sudo wifite
+ 1533  sudo apt install hcxdumptool
+ 1534  airmon-ng stop wlan0mon
+ 1535  sudo airmon-ng stop wlan0mon
+ 1536  mkdir OsBezMike
+ 1537  cd OsBezMike
+ 1538  nano boot.asm
+ 1539  cat boot.asm
+ 1540  nasm -g -f bin boot.asm
+ 1541  ls
+ 1542  qemu-system-i386 boot
+ 1543  nasm -h
+ 1544  BITS 16\n\nstart:\n\tmov ax, 07C0h\t\t; Set up 4K stack space after this bootloader\n\tadd ax, 288\t\t; (4096 + 512) / 16 bytes per paragraph\n\tmov ss, ax\n\tmov sp, 4096\n\n\tmov ax, 07C0h\t\t; Set data segment to where we're loaded\n\tmov ds, ax\n\n\n\tmov si, text_string\t; Put string position into SI\n\tcall print_string\t; Call our string-printing routine\n\n\tjmp $\t\t\t; Jump here - infinite loop!\n\n\n\ttext_string db 'This is my cool new OS!', 0\n\n\nprint_string:\t\t\t; Routine: output string in SI to screen\n\tmov ah, 0Eh\t\t; int 10h 'print char' function\n\n.repeat:\n\tlodsb\t\t\t; Get character from string\n\tcmp al, 0\n\tje .done\t\t; If char is zero, end of string\n\tint 10h\t\t\t; Otherwise, print it\n\tjmp .repeat\n\n.done:\n\tret\n\n\n\ttimes 510-($-$$) db 0\t; Pad remainder of boot sector with 0s\n\tdw 0xAA55\t\t; The standard PC boot signature\n
+ 1545  qemu -h
+ 1546  sudo apt install qemu
+ 1547  sudo apt install qemu-system
+ 1548  sudp apt-get update
+ 1549  sudo apt-get update
+ 1550  sudo apt-get update --fix-missing
+ 1551  sudo apt install qemu-system
+ 1552  qemu -h
+ 1553  system-qemu -h
+ 1554  qemu-system -h
+ 1555  qemu-system
+ 1556  sudo apt-get qemu-system
+ 1557  su root
+ 1558  cls
+ 1559  clear
+ 1560  system-qemu
+ 1561  qemu-system
+ 1562  sudo apt install qemu-system
+ 1563  sudo apt install LocalSend-1.17.0-linux-x86-64.deb
+ 1564  sudo apt install /LocalSend-1.17.0-linux-x86-64.deb
+ 1565  sudo apt install LocalSend-1.17.0-linux-x86-64.debb
+ 1566  sudo dpkg -i LocalSend-1.17.0-linux-x86-64.debb
+ 1567  ls
+ 1568  sudo dpkg -i LocalSend-1.17.0-linux-x86-64.deb
+ 1569  localsend
+ 1570  sudo apt install hcxtools
+ 1571  hcxtools -h
+ 1572  clear
+ 1573  cd OsBezMike
+ 1574  ls
+ 1575  copy boot.asm boot2.asm
+ 1576  copy /boot.asm /boot2.asm
+ 1577  copy /boot2.asm /boot.asm
+ 1578  man copy
+ 1579  touch VojtovaKnihovna.asm
+ 1580  nano VojtovaKnihovna.asm
+ 1581  ls
+ 1582  cd OsBezMike
+ 1583  nano AsmFunkce.asm
+ 1584  hcxpmktool -h
+ 1585  hcxpmktool -e "UPCFAA2A28"
+ 1586  wifite
+ 1587  sudo wifite
+ 1588  airmon-ng stop wlan0mon
+ 1589  airmon-ng sudo stop wlan0mon
+ 1590  sudo airmon-ng stop wlan0mon
+ 1591  ls
+ 1592  cd OsBezMike
+ 1593  ls
+ 1594  history
+ 1595  qemu -h
+ 1596  qemu-system -h
+ 1597  system-qemu -h
+ 1598  qemu-system-i386 boot
+ 1599  nano boot.asm
+ 1600  nano kernel.asm
+ 1601  nano boot.asm
+ 1602  nano kernel.asm
+ 1603  localsend
+ 1604  nmap ctf2025.fiks.d4vid.xyz
+ 1605  cd OsBezMike
+ 1606  vim kernel3
+ 1607  vim kernel3.asm
+ 1608  nasm -f bin kernel3b.asm -o kernel3b.bin\n
+ 1609  vim kernel3b.asm
+ 1610  nasm -f bin kernel3b.asm -o kernel3b.bin\n
+ 1611  ls
+ 1612  cat bootloader.bin kernel.bin > os-image.bin\n
+ 1613  cat boot.bin kernel3b.bin > os-image.bin\n
+ 1614  nano boot3.asm
+ 1615  nano boot2.asm
+ 1616  nasm -f bin boot3.asm -o boot3.bin\n
+ 1617  nano boot3.asm
+ 1618  nano boot4.asm
+ 1619  nasm -f bin boot4.asm -o boot4.bin\n
+ 1620  cat boot4.bin kernel3b.bin > os1.bin\n
+ 1621  ls
+ 1622  qemu-system-x86_64 \\n  -drive id=disk,file=os1.bin,format=raw,if=none \\n  -device usb-storage,drive=disk\n
+ 1623  qemu-system-i386 -drive format=raw,file=os1.bin\n
+ 1624  qemu-system-x86_64 -drive format=raw,file=os1.bin\n
+ 1625  lsblk
+ 1626  sudo dd if=boot4.bin of=/dev/sdb bs=512 count=1 conv=notrunc\n
+ 1627  sudo dd if=kernel3B.bin of=/dev/sdb bs=512 seek=1 conv=notrunc\n
+ 1628  sudo dd if=kernel3b.bin of=/dev/sdb bs=512 seek=1 conv=notrunc\n
+ 1629  sudo dd if=/dev/sdb bs=512 count=12 | hexdump -C\n
+ 1630  history
+ 1911  lsblk
+ 1912  mount /dev/sdb /mnt/disketa
+ 1913  sudo mount /dev/sdb /mnt/disketa
+ 1914  ls /mnt/disketa
+ 1915  sudo dd if=vesa_print3.bin of=/dev/sdb bs=512 count=1 conv=notrunc
+ 1916  history 7 >> historieee.txt
+ 1917  history 7
+ 1918  history 5 >> historieee.txt
+ 1919  history 5
+ 1920  history 3
+ 1921  history | tail -5
+ 1922  history | tail -11
